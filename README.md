@@ -1,12 +1,5 @@
 <h1 align="center">Rayis (Abdelrhman) — Ontologist & GeoAI Researcher</h1>
 
-<p align="center">
-  <img src="https://img.shields.io/badge/PhD-Keele%20University-1a5276?style=flat-square" alt="PhD Keele">
-  <img src="https://img.shields.io/badge/Research-GeoAI%20%7C%20Semantic%20Web%20%7C%20Smart%20Cities-2c3e50?style=flat-square" alt="Research">
-  <img src="https://img.shields.io/badge/Location-UK-34495e?style=flat-square" alt="UK">
-  <img src="https://img.shields.io/badge/Languages-Arabic%20%7C%20English-27ae60?style=flat-square" alt="Bilingual">
-</p>
-
 ---
 
 ### About
