@@ -25,7 +25,6 @@ I write code every day — Python is home, but I move between TypeScript, PHP, a
 | **[GeoIoT Core](https://github.com/Abdelrhman-Rayis/geoiot-georeason-experiment)** | GeoIoT ontology + GeoReason experiment suite — adopted in Keele 2026 strategy |
 | **[MCLpy](https://github.com/Abdelrhman-Rayis/mclpy)** | Microservice Composition Language for Python — ontology-bound data interfaces |
 | **[OOON](https://github.com/Abdelrhman-Rayis/ooot)** | Object-Oriented Ontology Notation — epistemic-access marks for spatial data (MCL 2.0, thesis Ch.4) |
-| **[GeoLibre](https://github.com/Abdelrhman-Rayis/GeoLibre)** | Cloud-native GIS platform — browser, desktop, mobile, and Jupyter |
 | **[Akaroon](https://github.com/Abdelrhman-Rayis/Akaroon)** | Sudanese heritage digital library — preserving knowledge for the next generation |
 | **[agentchan](https://github.com/Abdelrhman-Rayis/agentchan)** | Inter-agent communication protocol — durable messaging over filesystem, zero deps |
 | **[dev-environment](https://github.com/Abdelrhman-Rayis/dev-environment)** | Complete dev workflow — one command to bootstrap iTerm2, Neovim, Herdr, and tools |
